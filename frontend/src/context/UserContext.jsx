@@ -5,7 +5,7 @@ export const userDataContext = createContext()
 
 function UserContext({ children }) {
 
-    const serverUrl = "http://localhost:8000"
+    const serverUrl = "https://virtual-assistant-backend-70tp.onrender.com"
 
     const [userData, setUserData] = useState(null)
     
